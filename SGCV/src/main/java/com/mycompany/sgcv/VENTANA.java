@@ -8,7 +8,7 @@ public class VENTANA extends javax.swing.JFrame {
         initComponents();
         this.setLocationRelativeTo(null); // Centrar la ventana en pantalla
 
-        // 1. Asignar las manos (Cursor) a las etiquetas
+        // Cursor de mano en las opciones del menú
         txtNUEVOCLIENTE.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         txtSIMULAR.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         txtVENCIMIENTOS.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
@@ -16,7 +16,7 @@ public class VENTANA extends javax.swing.JFrame {
         txtHISTORIAL.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         txtCERRARSESION.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
 
-        // 2. Registrar las pantallas en el CardLayout
+        // Pantallas del sistema (CardLayout)
         jPanel3.setLayout(new java.awt.CardLayout());
         jPanel3.add(new PanelBienvenida(), "pnlBienvenida");
         jPanel3.add(new PnlNuevoCliente(), "pnlRegistrar");
@@ -49,7 +49,7 @@ public class VENTANA extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel2.setBackground(new java.awt.Color(153, 153, 255));
+        jPanel2.setBackground(new java.awt.Color(31, 58, 95));
 
         jPanel3.setBackground(new java.awt.Color(255, 255, 255));
         jPanel3.setPreferredSize(new java.awt.Dimension(800, 600));
@@ -162,8 +162,6 @@ public class VENTANA extends javax.swing.JFrame {
             .addComponent(jPanel3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 1157, Short.MAX_VALUE)
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addGap(33, 33, 33)
-                .addComponent(txtCERRARSESION)
-                .addGap(343, 343, 343)
                 .addComponent(txtNUEVOCLIENTE, javax.swing.GroupLayout.PREFERRED_SIZE, 111, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(txtSIMULAR, javax.swing.GroupLayout.PREFERRED_SIZE, 130, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -173,12 +171,14 @@ public class VENTANA extends javax.swing.JFrame {
                 .addComponent(txtREGISTRARPAGO, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(txtHISTORIAL)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGap(0, 0, Short.MAX_VALUE)
+                .addComponent(txtCERRARSESION)
+                .addGap(33, 33, 33))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                .addContainerGap(29, Short.MAX_VALUE)
+                .addContainerGap(20, Short.MAX_VALUE)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(txtNUEVOCLIENTE)
                     .addComponent(txtSIMULAR)
@@ -186,9 +186,8 @@ public class VENTANA extends javax.swing.JFrame {
                     .addComponent(txtREGISTRARPAGO)
                     .addComponent(txtHISTORIAL)
                     .addComponent(txtCERRARSESION))
-                .addGap(26, 26, 26)
-                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, 560, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(46, 46, 46))
+                .addGap(20, 20, 20)
+                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, 560, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -290,15 +289,8 @@ public class VENTANA extends javax.swing.JFrame {
         txtCERRARSESION.setForeground(java.awt.Color.WHITE);
     }//GEN-LAST:event_txtCERRARSESIONMouseExited
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
+        // Look and feel Nimbus
         try {
             for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
                 if ("Nimbus".equals(info.getName())) {
@@ -309,9 +301,7 @@ public class VENTANA extends javax.swing.JFrame {
         } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
             logger.log(java.util.logging.Level.SEVERE, null, ex);
         }
-        //</editor-fold>
 
-        /* Create and display the form */
         java.awt.EventQueue.invokeLater(() -> new VENTANA().setVisible(true));
     }
 

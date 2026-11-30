@@ -9,7 +9,19 @@ public class InicioSesion extends javax.swing.JFrame {
 
     public InicioSesion() {
         initComponents();
+        aplicarEstilo();
         this.setLocationRelativeTo(null);
+    }
+
+    // Estilo (fuera del código generado, así NetBeans no lo borra)
+    private void aplicarEstilo() {
+        jLabel1.setForeground(java.awt.Color.WHITE);
+        jLabel3.setForeground(Estilo.TEXTO);
+        jLabel4.setForeground(Estilo.TEXTO);
+        Estilo.campo(txtUsuario);
+        Estilo.campo(txtPSW);
+        Estilo.boton(btnACCEDER, Estilo.VERDE);
+        Estilo.boton(btnCANCELAR, Estilo.ROJO);
     }
     
 
@@ -29,11 +41,10 @@ public class InicioSesion extends javax.swing.JFrame {
         jLabel5 = new javax.swing.JLabel();
         jLabel6 = new javax.swing.JLabel();
         jLabel7 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel1.setBackground(new java.awt.Color(153, 153, 255));
+        jPanel1.setBackground(new java.awt.Color(31, 58, 95));
 
         jLabel1.setFont(new java.awt.Font("Tw Cen MT", 1, 28)); // NOI18N
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -41,41 +52,42 @@ public class InicioSesion extends javax.swing.JFrame {
         jLabel1.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
 
         jPanel2.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel2.setPreferredSize(new java.awt.Dimension(620, 269));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
-        jPanel2.add(txtUsuario, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 74, 205, -1));
+        jPanel2.add(txtUsuario, new org.netbeans.lib.awtextra.AbsoluteConstraints(365, 66, 205, 28));
 
         jLabel3.setFont(new java.awt.Font("Times New Roman", 0, 14)); // NOI18N
         jLabel3.setText("Usuario");
-        jPanel2.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(292, 77, -1, -1));
+        jPanel2.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 71, -1, -1));
 
         jLabel4.setFont(new java.awt.Font("Times New Roman", 0, 14)); // NOI18N
         jLabel4.setText("Contraseña");
-        jPanel2.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(292, 111, -1, -1));
+        jPanel2.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 115, -1, -1));
 
         txtPSW.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 txtPSWActionPerformed(evt);
             }
         });
-        jPanel2.add(txtPSW, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 108, 205, -1));
+        jPanel2.add(txtPSW, new org.netbeans.lib.awtextra.AbsoluteConstraints(365, 110, 205, 28));
 
-        btnACCEDER.setBackground(new java.awt.Color(113, 238, 113));
+        btnACCEDER.setBackground(new java.awt.Color(46, 158, 107));
         btnACCEDER.setText("ACCEDER");
         btnACCEDER.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnACCEDERActionPerformed(evt);
             }
         });
-        jPanel2.add(btnACCEDER, new org.netbeans.lib.awtextra.AbsoluteConstraints(317, 164, -1, -1));
+        jPanel2.add(btnACCEDER, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 176, -1, -1));
 
-        btnCANCELAR.setBackground(new java.awt.Color(249, 94, 94));
+        btnCANCELAR.setBackground(new java.awt.Color(214, 69, 69));
         btnCANCELAR.setText("CANCELAR");
         btnCANCELAR.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnCANCELARActionPerformed(evt);
             }
         });
-        jPanel2.add(btnCANCELAR, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 164, -1, -1));
+        jPanel2.add(btnCANCELAR, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 176, -1, -1));
         jPanel2.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(25, 293, -1, -1));
         jPanel2.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(42, 31, -1, -1));
 
@@ -109,18 +121,10 @@ public class InicioSesion extends javax.swing.JFrame {
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-            .addGroup(layout.createSequentialGroup()
-                .addGap(106, 106, 106)
-                .addComponent(jLabel2)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel2)
-                .addGap(0, 0, Short.MAX_VALUE))
+            .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
 
         pack();
@@ -211,7 +215,6 @@ public class InicioSesion extends javax.swing.JFrame {
     }//GEN-LAST:event_btnCANCELARActionPerformed
 
     private void txtPSWActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtPSWActionPerformed
-        // TODO add your handling code here:
     }//GEN-LAST:event_txtPSWActionPerformed
 
     public static void main(String args[]) {
@@ -225,7 +228,6 @@ public class InicioSesion extends javax.swing.JFrame {
     private javax.swing.JButton btnACCEDER;
     private javax.swing.JButton btnCANCELAR;
     private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;

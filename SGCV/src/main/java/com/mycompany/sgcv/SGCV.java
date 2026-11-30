@@ -14,6 +14,9 @@ public class SGCV {
         try {
             // Intentar abrir el puerto local
             socketControl = new ServerSocket(PUERTO_CONTROL);
+
+            // Migración de USUARIOS.txt a USUARIOS.dat (solo actúa la primera vez)
+            new GestionUsuarios().migrarDesdeTxt();
             
             // Si el puerto está libre, se inicia la aplicación (pantalla de inicio de sesión)
             java.awt.EventQueue.invokeLater(() -> {
