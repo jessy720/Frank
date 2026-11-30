@@ -80,7 +80,7 @@ public class PnlNuevoCliente extends javax.swing.JPanel {
         jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         jPanel3.add(jComboBox1, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 320, 160, -1));
 
-        jLabel1.setIcon(new javax.swing.ImageIcon("C:\\Users\\frank\\Documents\\SGCV (3)\\SGCV\\src\\main\\resources\\Imagenes\\ClienteN.png")); // NOI18N
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/ClienteN.png"))); // NOI18N
         jPanel3.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 150, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);

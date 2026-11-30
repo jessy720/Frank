@@ -119,7 +119,7 @@ public class PnlCredito extends javax.swing.JPanel {
         jLabel15.setText("<html><center>CRÉDITO VEHICULAR</center></html>");
         jPanel3.add(jLabel15, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 140, 560, -1));
 
-        jLabel9.setIcon(new javax.swing.ImageIcon("C:\\Users\\frank\\Documents\\SGCV (3)\\SGCV\\src\\main\\resources\\Imagenes\\Credito.png")); // NOI18N
+        jLabel9.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/Credito.png"))); // NOI18N
         jPanel3.add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(540, 140, 400, 250));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);

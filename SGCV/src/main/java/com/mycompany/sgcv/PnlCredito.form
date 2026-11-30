@@ -284,7 +284,7 @@
         <Component class="javax.swing.JLabel" name="jLabel9">
           <Properties>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="2" name="C:\Users\frank\Documents\SGCV (3)\SGCV\src\main\resources\Imagenes\Credito.png"/>
+              <Image iconType="3" name="/Imagenes/Credito.png"/>
             </Property>
           </Properties>
           <Constraints>
